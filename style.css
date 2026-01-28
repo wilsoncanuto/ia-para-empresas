@@ -1,0 +1,523 @@
+/* =====================
+ RESET E BASE
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* =====================
+ FUNDO COM PARTÍCULAS
+===================== */
+
+/* PARTÍCULAS */
+#particles-js {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+
+/* =====================
+ MENU
+===================== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  z-index: 10;
+}
+
+nav a {
+  color: #7fd6ff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* =====================
+ SEÇÕES
+===================== */
+header,
+section {
+  min-height: 100vh;
+  padding: 100px 20px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 720px;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 2.3em;
+  margin-bottom: 20px;
+  color: #1f3c88;
+}
+
+h3 {
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 3vw, 1.4rem);
+}
+
+
+
+/* =====================
+ PAPEL / GLASS
+===================== */
+.papel {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+.papel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #000;
+  padding: 40px;
+  border-radius: 22px;
+  max-width: 720px;
+  width: 90%;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.35);
+  animation: flutuar 6s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.papel p,
+.papel li {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #222;
+  list-style: none;
+}
+
+.papel ul {
+  padding: 0;
+}
+
+/* =====================
+ BOTÕES
+===================== */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: #7fd6ff;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  transform: scale(1.05);
+}
+
+/* =====================
+ INPUTS
+===================== */
+input {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  margin: 10px auto;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  display: block;
+  outline: none;
+}
+
+/* =====================
+ LOGIN
+===================== */
+#login .papel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#login input {
+  margin-bottom: 15px;
+}
+
+/* =====================
+ PLANOS
+===================== */
+.plano {
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 18px;
+  margin-top: 20px;
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* =====================
+ CHAT
+===================== */
+#chatbox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 260px;
+  background: rgba(0,0,0,0.85);
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 9;
+}
+
+#chat-header {
+  background: #7fd6ff;
+  color: #000;
+  padding: 10px;
+  font-weight: bold;
+}
+
+#chat-mensagens {
+  height: 150px;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 0.9em;
+}
+
+#chat-input {
+  width: 100%;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+/* =====================
+ WHATSAPP
+===================== */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 9;
+}
+
+/* =====================
+ RESPONSIVO
+===================== */
+@media (max-width: 768px) {
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  h1 {
+    font-size: 2.2em;
+  }
+
+  h2 {
+    font-size: 1.8em;
+  }
+
+  .papel {
+    padding: 30px 20px;
+  }
+
+  #chatbox {
+    width: 220px;
+  }
+}
+
+/* =====================
+ CONTATO
+===================== */
+#contato a {
+  color: #1f3c88;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contato a:hover {
+  text-decoration: underline;
+}
+
+#contato form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#contato textarea {
+  width: 100%;
+  max-width: 400px;
+  height: 120px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 1em;
+  margin-bottom: 15px;
+}
+
+#contato input {
+  max-width: 400px;
+}
+
+/* =====================
+ RODAPÉ
+===================== */
+footer {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  color: #7fd6ff;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+
+/* =====================
+ FUNDO IA FUTURISTA
+===================== */
+#particles-js {
+  background:
+    radial-gradient(circle at top, #0ff 0%, transparent 40%),
+    radial-gradient(circle at bottom, #00f 0%, transparent 40%),
+    linear-gradient(135deg, #020024, #090979, #020024);
+}
+
+/* =====================
+ MATRIX
+===================== */
+
+#matrix {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+
+body,
+header,
+section,
+nav,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* =====================
+ ANIMAÇÕES & INTERAÇÃO
+===================== */
+section {
+  transition: box-shadow 0.6s, transform 0.6s;
+}
+
+section.ativo {
+  box-shadow: 0 0 40px rgba(0,255,255,0.4);
+  transform: scale(1.01);
+}
+
+/* =====================
+ OLHO IA
+===================== */
+#eye {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #00ffff, #002233);
+  box-shadow: 0 0 40px #00ffff;
+  z-index: 9999;
+}
+
+#pupil {
+  width: 25px;
+  height: 25px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* =====================
+ AVATAR IA
+===================== */
+#avatar-ia {
+  position: fixed;
+  left: 30px;
+  bottom: 30px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #00ff9c, #003333);
+  box-shadow: 0 0 30px #00ff9c;
+  animation: pulseIA 2s infinite;
+}
+
+@keyframes pulseIA {
+  0% { box-shadow: 0 0 20px #00ff9c; }
+  50% { box-shadow: 0 0 50px #00ffff; }
+  100% { box-shadow: 0 0 20px #00ff9c; }
+}
+
+/* =====================
+ MENU HAMBÚRGUER
+===================== */
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 35px;
+  height: 30px;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+.menu-toggle span {
+  height: 4px;
+  background: #00ffff;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #00ffff;
+  transition: 0.3s;
+}
+
+/* =====================
+ MENU MOBILE
+===================== */
+@media (max-width: 900px) {
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    transition: right 0.4s ease;
+    z-index: 9999;
+  }
+
+  nav.ativo {
+    right: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+
+/* =====================
+ AJUSTE GLOBAL RESPONSIVO
+===================== */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+
+
+@media (max-width: 600px) {
+  #chatbox {
+    width: 90%;
+    right: 5%;
+    bottom: 10px;
+  }
+
+  #eye,
+  #avatar-ia {
+    transform: scale(0.8);
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  #matrix {
+    display: none;
+  }
+}

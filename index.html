@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- DESENVOLVEDOR WILSON CANUTO 28/01/2026 -->
+<head>
+  <meta charset="UTF-8">
+  <title>WCGR | Assistente Virtual IA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- AVATAR IA -->
+  <div id="avatar-ia"></div>
+
+  <!-- OLHO -->
+  <div id="eye">
+    <div id="pupil"></div>
+  </div>
+
+  <!-- PARTÍCULAS / FUNDO -->
+  <canvas id="matrix"></canvas>
+  <div id="particles-js"></div>
+
+  <!-- MENU MOBILE -->
+  <div class="menu-toggle" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- MENU -->
+  <nav>
+    <a href="#inicio">Home</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+    <a href="#cliente">Área do Cliente</a>
+    <a href="#login">Login</a>
+    <a href="#cadastro">Cadastro</a>
+    <a href="#vendas">Planos</a>
+  </nav>
+
+  <!-- INÍCIO -->
+  <header id="inicio">
+    <div class="container">
+      <h1>Assistente Virtual com IA e Voz</h1>
+      <p>Organização, produtividade e inteligência para negócios modernos.</p>
+      <a class="btn" href="#servicos">Conheça os Serviços</a>
+    </div>
+  </header>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="papel">
+      <h2>Serviços</h2>
+      <ul>
+        <li>Gestão de agenda inteligente</li>
+        <li>Automação administrativa</li>
+        <li>Atendimento com IA e voz</li>
+        <li>Chatbots personalizados</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="papel">
+      <h2>Sobre</h2>
+      <p>
+        Sou WCGR, assistente virtual especializada em produtividade,
+        automação e inteligência artificial. Auxilio empresas a ganhar tempo,
+        reduzir custos e escalar resultados com tecnologia.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="papel">
+      <h2>Contato</h2>
+
+      <p>
+        📍 <strong>Endereço</strong><br>
+        Rua Pindamonhangaba, 153<br>
+        CEP 03150-080 – São Paulo / SP
+      </p>
+
+      <p>
+        📞 <strong>Telefone</strong><br>
+        <a href="tel:+5511920075447">(11) 9200-75447</a>
+      </p>
+
+      <p>
+        📧 <strong>E-mail</strong><br>
+        <a href="mailto:wcwilson215@gmail.com">
+          wcwilson215@gmail.com
+        </a>
+      </p>
+
+      <!-- MAPA -->
+      <iframe
+        src="https://www.google.com/maps?q=Rua%20Pindamonhangaba%20153%20São%20Paulo&output=embed"
+        width="100%"
+        height="250"
+        style="border:0; border-radius:15px; margin:20px 0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+
+      <!-- FORMULÁRIO -->
+      <form
+        action="https://formsubmit.co/wcwilson215@gmail.com"
+        method="POST">
+
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="Novo contato pelo site">
+        <input type="hidden" name="_template" value="table">
+
+        <input type="text" name="nome" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+
+        <button type="submit" class="btn">Enviar Mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ÁREA DO CLIENTE -->
+  <section id="cliente">
+    <div class="papel">
+      <h2>Área do Cliente</h2>
+      <p>
+        Espaço exclusivo para clientes acompanharem serviços,
+        relatórios, suporte e novidades.
+      </p>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login">
+    <div class="papel">
+      <h2>Login</h2>
+      <input id="login-email" placeholder="E-mail">
+      <input id="login-senha" type="password" placeholder="Senha">
+      <button class="btn" onclick="login()">Entrar</button>
+      <p id="login-msg"></p>
+    </div>
+  </section>
+
+  <!-- CADASTRO -->
+  <section id="cadastro">
+    <div class="papel">
+      <h2>Cadastro</h2>
+      <input id="cad-email" placeholder="E-mail">
+      <input id="cad-senha" type="password" placeholder="Senha">
+      <button class="btn" onclick="cadastrar()">Criar Conta</button>
+      <p id="cad-msg"></p>
+    </div>
+  </section>
+
+  <!-- VENDAS -->
+  <section id="vendas">
+    <div class="papel">
+      <h2>Planos e Pagamento</h2>
+
+      <div class="plano">
+        <h3>Plano Profissional</h3>
+        <p><strong>R$ 99,00 / mês</strong></p>
+
+        <button class="btn" onclick="pagar('PIX')">PIX</button>
+        <button class="btn" onclick="pagar('Cartão')">Cartão</button>
+        <button class="btn" onclick="pagar('Boleto')">Boleto</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAT -->
+  <div id="chatbox">
+    <div id="chat-header">Assistente Virtual</div>
+    <div id="chat-mensagens"></div>
+    <input id="chat-input" placeholder="Digite sua mensagem">
+    <button class="btn" onclick="ouvir()">🎤 Falar</button>
+  </div>
+
+  <!-- WHATSAPP -->
+  <a class="whatsapp" href="https://wa.me/55920075447" target="_blank">
+    WhatsApp
+  </a>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2026 – WCGR Inteligência IA</p>
+  </footer>
+
+</body>
+</html>
